@@ -1,0 +1,25 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'DM Sans', ui-sans-serif, system-ui, sans-serif;
+  --color-nexus-bg: #f4f6fb;
+  --color-nexus-surface: #ffffff;
+  --color-nexus-text: #0b1220;
+  --color-nexus-muted: #64748b;
+  --color-nexus-border: rgba(15, 23, 42, 0.10);
+  --color-nexus-accent: #0b63d1;
+  --color-nexus-accent-dim: #094faa;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100svh;
+  background: var(--color-nexus-bg);
+  color: var(--color-nexus-text);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
